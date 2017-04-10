@@ -1,4 +1,4 @@
-Project Hardware:
+# Project Hardware:
 
 * [UP board 4GB RAM+ 32 GB eMMC](http://up-shop.org/up-boards/43-up-board-4b-32-gb-emmc-memory.html)
 * [Intel RealSense R200](https://software.intel.com/en-us/realsense/r200camera)
@@ -6,7 +6,7 @@ Project Hardware:
 * [Adafruit DC & Stepper Motor HAT for Raspberry Pi](https://www.adafruit.com/products/2348)
 * [Robot Chassis](https://www.amazon.com/UniHobby-Chassis-Maximum-Aluminum-Projects/dp/B01IRKKGKI/ref=sr_1_6?ie=UTF8&qid=1491499571&sr=8-6&keywords=Smart+Car+Chassis+4WD)
 
-Setting up the UP Board:
+# Setting up the UP Board:
 
 The UP board does not come with an operating system installed. We are currently running Ubuntu 16.04 with an UP board specific Kernel.
 
