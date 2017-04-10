@@ -26,11 +26,9 @@ To setup the UP board, follow these steps in order.
 
 4. Install OpenCV computer vision software
 * Easiest way to install OpenCV is to use an install script
-* create a file "install-opencv.sh"
-          emacs install-opencv.sh
-* Copy the script here into the new file and save: https://github.com/milq/milq/blob/master/scripts/bash/install-opencv.sh
-* Run the install script- this will take some time
-           bash install-opencv.sh
+* create a file "install-opencv.sh": `emacs install-opencv.sh`
+* Copy the script here into the new file and save: [install script]( https://github.com/milq/milq/blob/master/scripts/bash/install-opencv.sh)
+* Run the install script- this will take some time `bash install-opencv.sh`
 
 5. Install QT Creator development IDE (This needs to be updated with final file association steps)
 * Follow installation guide here: https://wiki.qt.io/Install_Qt_5_on_Ubuntu
