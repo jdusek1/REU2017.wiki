@@ -19,9 +19,9 @@ To setup the UP board, follow these steps in order.
 * To install librealsense, follow the instructions in the installation guide here: [instructions](https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md)
 
 3. Install pyrealsense, which is a python wrapper for the Librealsense API.
-* The GitHub repository for pyrealsense is here: https://github.com/toinsson/pyrealsense
+* The GitHub repository for pyrealsense is here: [pyrealsense](https://github.com/toinsson/pyrealsense)
 * Best way to install pyrealsense is to use pip as root
-          sudo pip install pyrealsense
+``sudo pip install pyrealsense
 * pip should already be installed with python, but if not you may have to install setuptools and wheel
 
 4. Install OpenCV computer vision software
