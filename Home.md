@@ -31,50 +31,53 @@ To setup the UP board, follow these steps in order.
 * Run the install script- this will take some time `bash install-opencv.sh`
 
 5. Install QT Creator development IDE (This needs to be updated with final file association steps)
-* Follow installation guide here: https://wiki.qt.io/Install_Qt_5_on_Ubuntu
+* Follow installation guide here: [install guide](https://wiki.qt.io/Install_Qt_5_on_Ubuntu)
 
 6. Install the UP board linux kernel for Ubuntu 16.04
-* Installation instructions can be found on the UP wiki here: https://up-community.org/wiki/Ubuntu
+* Installation instructions can be found on the UP wiki here: [UP wiki](https://up-community.org/wiki/Ubuntu)
 
 7. Remove generic linux kernels
 * This ensures the board boots using the UP board kernel
-* Instructions for removing the generic kernel are here: https://up-community.org/wiki/Ubuntu
+* Instructions for removing the generic kernel are here: [kernel removal](https://up-community.org/wiki/Ubuntu)
 
 # Using the AdaFruit DC & Stepper Motor Hat:
 
-The Adafruit DC & Stepper Motor Hat is found here: https://www.adafruit.com/products/2348
+The Adafruit DC & Stepper Motor Hat is found here: [Product page](https://www.adafruit.com/products/2348)
 
 1. Download and install the AdaFruit python code that has been modified by Emutex for the Up Board
 
-Install the "Adafruit_GPIO" library following the instructions at the top of the page here under "overview": https://up-community.org/wiki/Adafruit
-Install the "Adafruit Motor HAT Python library" following instructions here: https://up-community.org/wiki/Adafruit#Using_Adafruit_DC_.26_Stepper_Motor_HAT_on_UP
-2. Solder headers and terminal blocks as shown here: https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
+* Install the "Adafruit_GPIO" library following the instructions at the top of the page here under "overview": [GPIO library](https://up-community.org/wiki/Adafruit)
+* Install the "Adafruit Motor HAT Python library" following instructions here: [Motor hat library](https://up-community.org/wiki/Adafruit#Using_Adafruit_DC_.26_Stepper_Motor_HAT_on_UP)
 
-3. Connect to power supply or battery: https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/powering-motors
+2. Solder headers and terminal blocks as shown here: [hardware setup](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi)
 
-4. Connect appropriate DC motor (NOTE: example code DCTest.py works with block M3, not M1): https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/using-dc-motors
+3. Connect to power supply or battery: [powering the hat](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/powering-motors)
 
-5. To run an example, follow the directions here: https://up-community.org/wiki/Adafruit#Using_Adafruit_DC_.26_Stepper_Motor_HAT_on_UP
+4. Connect appropriate DC motor (NOTE: example code DCTest.py works with block M3, not M1): [connecting DC motors](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/using-dc-motors)
 
-NOTE: examples must be run as root: sudo python DCTest.py
-Using the AdaFruit 16 Channel PWM/Servo Hat:
+5. To run an example, follow the directions here: [examples](https://up-community.org/wiki/Adafruit#Using_Adafruit_DC_.26_Stepper_Motor_HAT_on_UP)
 
-The Adafruit 16 Channel PWM/Servo Hat is found here: https://www.adafruit.com/products/2327
+NOTE: examples must be run as root: `sudo python DCTest.py`
+
+# Using the AdaFruit 16 Channel PWM/Servo Hat:
+
+The Adafruit 16 Channel PWM/Servo Hat is found here: [product page](https://www.adafruit.com/products/2327)
 
 1. Download and install the AdaFruit python code that has been modified by Emutex for the Up Board
 
-Install the "Adafruit_GPIO" library following the instructions at the top of the page here under "overview": https://up-community.org/wiki/Adafruit
-Install the "Adafruit_PCA9685" Python library following instructions here: https://up-community.org/wiki/Adafruit#Using_Adafruit_16-Channel_PWM_.2F_Servo_HAT_on_UP
+* Install the "Adafruit_GPIO" library following the instructions at the top of the page here under "overview": [GPIO library](https://up-community.org/wiki/Adafruit)
+* Install the "Adafruit_PCA9685" Python library following instructions here: [Servo hat library](https://up-community.org/wiki/Adafruit#Using_Adafruit_16-Channel_PWM_.2F_Servo_HAT_on_UP)
+
 2. Install MRAA which is needed to manage some I2C communication tasks
+* MRAA GitHub repository is here: [MRAA](https://github.com/intel-iot-devkit/mraa)
+* Follow the instructions under "Installing on Ubuntu"
 
-MRAA GiHub repository is here: https://github.com/intel-iot-devkit/mraa
-Follow the instructions under "Installing on Ubuntu"
-3. Solder headers and terminal blocks as shown here: https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/
+3. Solder headers and terminal blocks as shown here: [hardware setup](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/)
 
-4. Connect to power supply or battery: https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/powering-servos
+4. Connect to power supply or battery: [powering the hat](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/powering-servos)
 
-5. Connect appropriate servo: https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/connecting-servoss
+5. Connect appropriate servo: [servo connection](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi/connecting-servoss)
 
-6. To run an example, follow the directions here: https://up-community.org/wiki/Adafruit#Using_Adafruit_16-Channel_PWM_.2F_Servo_HAT_on_UP
+6. To run an example, follow the directions here: [examples](https://up-community.org/wiki/Adafruit#Using_Adafruit_16-Channel_PWM_.2F_Servo_HAT_on_UP)
 
-NOTE: examples must be run as root: sudo python simpletest.py
+NOTE: examples must be run as root: `sudo python simpletest.py`
