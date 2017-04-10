@@ -1,10 +1,10 @@
 Project Hardware:
 
-* [UP board 4GB RAM+ 32 GB eMMC:](http://up-shop.org/up-boards/43-up-board-4b-32-gb-emmc-memory.html)
-* Intel RealSense R200: https://software.intel.com/en-us/realsense/r200camera
-* Adafruit 16-Channel PWM / Servo HAT for Raspberry Pi: https://www.adafruit.com/products/2327
-* Adafruit DC & Stepper Motor HAT for Raspberry Pi: https://www.adafruit.com/products/2348
-* Robot Chassis: https://www.amazon.com/UniHobby-Chassis-Maximum-Aluminum-Projects/dp/B01IRKKGKI/ref=sr_1_6?ie=UTF8&qid=1491499571&sr=8-6&keywords=Smart+Car+Chassis+4WD
+* [UP board 4GB RAM+ 32 GB eMMC](http://up-shop.org/up-boards/43-up-board-4b-32-gb-emmc-memory.html)
+* [Intel RealSense R200](https://software.intel.com/en-us/realsense/r200camera)
+* [Adafruit 16-Channel PWM / Servo HAT for Raspberry Pi](https://www.adafruit.com/products/2327)
+* [Adafruit DC & Stepper Motor HAT for Raspberry Pi](https://www.adafruit.com/products/2348)
+* [Robot Chassis](https://www.amazon.com/UniHobby-Chassis-Maximum-Aluminum-Projects/dp/B01IRKKGKI/ref=sr_1_6?ie=UTF8&qid=1491499571&sr=8-6&keywords=Smart+Car+Chassis+4WD)
 
 Setting up the UP Board:
 
@@ -15,8 +15,8 @@ To setup the UP board, follow these steps in order.
 1. Install Ubuntu 16.04 using a bootable usb drive (Daniel has a drive available, or a new drive can be made. If making a new drive, it is easiest to do from a Linux machine.)
 
 2. Install Librealsense with necessary patches. Librealsense is a cross platform API for the Real Sense depth camera.
-* The GitHub repository for Librealsense can be found here: https://github.com/IntelRealSense/librealsense
-* To install librealsense, follow the instructions in the installation guide here: https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md
+* The GitHub repository for Librealsense can be found here: [librealsense](https://github.com/IntelRealSense/librealsense)
+* To install librealsense, follow the instructions in the installation guide here: [instructions](https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md)
 
 3. Install pyrealsense, which is a python wrapper for the Librealsense API.
 * The GitHub repository for pyrealsense is here: https://github.com/toinsson/pyrealsense
