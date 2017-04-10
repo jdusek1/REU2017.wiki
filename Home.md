@@ -15,34 +15,34 @@ To setup the UP board, follow these steps in order.
 1. Install Ubuntu 16.04 using a bootable usb drive (Daniel has a drive available, or a new drive can be made. If making a new drive, it is easiest to do from a Linux machine.)
 
 2. Install Librealsense with necessary patches. Librealsense is a cross platform API for the Real Sense depth camera.
+* The GitHub repository for Librealsense can be found here: https://github.com/IntelRealSense/librealsense
+* To install librealsense, follow the instructions in the installation guide here: https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md
 
-The GitHub repository for Librealsense can be found here: https://github.com/IntelRealSense/librealsense
-To install librealsense, follow the instructions in the installation guide here: https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md
 3. Install pyrealsense, which is a python wrapper for the Librealsense API.
+* The GitHub repository for pyrealsense is here: https://github.com/toinsson/pyrealsense
+* Best way to install pyrealsense is to use pip as root
+          sudo pip install pyrealsense
+* pip should already be installed with python, but if not you may have to install setuptools and wheel
 
-The GitHub repository for pyrealsense is here: https://github.com/toinsson/pyrealsense
-Best way to install pyrealsense is to use pip as root
-sudo pip install pyrealsense
-pip should already be installed with python, but if not you may have to install setuptools and wheel
 4. Install OpenCV computer vision software
+* Easiest way to install OpenCV is to use an install script
+* create a file "install-opencv.sh"
+          emacs install-opencv.sh
+* Copy the script here into the new file and save: https://github.com/milq/milq/blob/master/scripts/bash/install-opencv.sh
+* Run the install script- this will take some time
+           bash install-opencv.sh
 
-Easiest way to install OpenCV is to use an install script
-create a file "install-opencv.sh"
-emacs install-opencv.sh
-Copy the script here into the new file and save: https://github.com/milq/milq/blob/master/scripts/bash/install-opencv.sh
-Run the install script- this will take some time
-bash install-opencv.sh
 5. Install QT Creator development IDE (This needs to be updated with final file association steps)
+* Follow installation guide here: https://wiki.qt.io/Install_Qt_5_on_Ubuntu
 
-Follow installation guide here: https://wiki.qt.io/Install_Qt_5_on_Ubuntu
 6. Install the UP board linux kernel for Ubuntu 16.04
+* Installation instructions can be found on the UP wiki here: https://up-community.org/wiki/Ubuntu
 
-Installation instructions can be found on the UP wiki here: https://up-community.org/wiki/Ubuntu
 7. Remove generic linux kernels
+* This ensures the board boots using the UP board kernel
+* Instructions for removing the generic kernel are here: https://up-community.org/wiki/Ubuntu
 
-This ensures the board boots using the UP board kernel
-Instructions for removing the generic kernel are here: https://up-community.org/wiki/Ubuntu
-Using the AdaFruit DC & Stepper Motor Hat:
+# Using the AdaFruit DC & Stepper Motor Hat:
 
 The Adafruit DC & Stepper Motor Hat is found here: https://www.adafruit.com/products/2348
 
